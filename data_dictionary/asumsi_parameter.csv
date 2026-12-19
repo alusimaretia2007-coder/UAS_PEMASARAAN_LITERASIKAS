@@ -1,0 +1,22 @@
+ID,Parameter,Satuan,Rendah,Dasar,Tinggi,Status data,Sumber / dasar
+A01,Populasi proksi: pengguna QRIS akhir 2025,juta orang,59.53,59.53,59.53,Observasi sekunder (proksi),Bank Indonesia via GoodStats (2026). Proksi konsumen aktif pembayaran digital; definisi 'pengguna' mengikuti sumber.
+A02,Pangsa Gen Z + Milenial dalam pengguna internet,proporsi,0.5071,0.5071,0.5071,Observasi sekunder,"APJII 2025 via Bloomberg Technoz: Gen Z 25,54% + Milenial 25,17%. Batas usia generasi berbeda antar media."
+A03,Pangsa pekerja berpenghasilan reguler di Gen Z+Milenial,proporsi,0.25,0.35,0.45,Asumsi,Data tidak tersedia pada sumber yang dikaji. Rentang diuji sebagai sensitivitas.
+A04,Penetrasi unduhan 12 bulan dari pasar terlayani (SAM),proporsi,0.003,0.006,0.012,Asumsi,Tidak ada benchmark terverifikasi; diuji sebagai rentang.
+A05,Tingkat aktivasi (unduhan menjadi pengguna aktif),proporsi,0.35,0.45,0.55,Asumsi,Tidak ada benchmark terverifikasi.
+A06,Churn bulanan pengguna aktif,proporsi/bulan,0.12,0.08,0.05,Asumsi,Skenario rendah = churn lebih tinggi.
+A07,Konversi pengguna aktif ke berbayar,proporsi,0.015,0.03,0.05,Asumsi,Tidak ada benchmark terverifikasi.
+A08,Churn bulanan pelanggan berbayar,proporsi/bulan,0.1,0.06,0.04,Asumsi,Tidak ada benchmark terverifikasi.
+A09,Harga langganan premium,Rp/bulan,29000,29000,29000,Asumsi,WTP tidak tersedia dari sumber; diuji pada tabel sensitivitas Rp19.000-45.000.
+A10,Biaya variabel per pelanggan berbayar (gateway + dukungan),Rp/bulan,3000,3000,3000,Asumsi,Perkiraan desain; harus diganti kuotasi vendor.
+A11,Biaya infrastruktur per MAU,Rp/bulan,300,300,300,Asumsi,Perkiraan desain; harus diganti kuotasi penyedia cloud.
+A12,"Biaya tetap bulanan (tim kecil, kepatuhan, perangkat)",Rp/bulan,150000000,150000000,150000000,Asumsi,Perkiraan desain tim 5 orang; bukan data gaji nyata.
+A13,Biaya per unduhan (blended),Rp/unduhan,12000,8000,5000,Asumsi,Campuran owned/earned/paid; tidak ada benchmark terverifikasi.
+A14,Rasio DAU terhadap MAU,proporsi,0.2,0.3,0.4,Asumsi,Perkiraan desain.
+A15,Konkurensi puncak (jam sibuk) sebagai pangsa DAU,proporsi,0.1,0.1,0.1,Asumsi,Perkiraan desain.
+A16,Kapasitas sesi konkuren sistem (desain konseptual),sesi,2500,2500,2500,Asumsi,"Target desain konseptual, belum diuji beban."
+A17,Tiket dukungan per MAU per bulan,proporsi,0.05,0.03,0.02,Asumsi,Perkiraan desain.
+A18,Kapasitas satu agen dukungan,tiket/bulan,550,550,550,Asumsi,25 tiket/hari x 22 hari kerja (perkiraan).
+A19,Jumlah agen dukungan tersedia,orang,2,2,2,Asumsi,Perkiraan desain tim.
+A20,Pengali lonjakan trafik saat kampanye,kali,3,3,3,Asumsi,Skenario stres konseptual.
+A21,Biaya tetap bulanan - opsi lean (MVP kemitraan),Rp/bulan,60000000,60000000,60000000,Asumsi,Opsi pengurangan biaya untuk fase validasi.

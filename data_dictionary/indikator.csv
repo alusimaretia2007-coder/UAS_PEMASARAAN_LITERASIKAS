@@ -1,0 +1,13 @@
+ID,Indikator,Definisi operasional,Satuan,Periode,Nilai,Sumber (ringkas),Status data,Alasan pemilihan,Keterbatasan
+I1,Pengguna internet Indonesia,Individu pengguna internet menurut survei APJII,juta orang,2025,229.43,"APJII 2025 via Bisnis.com (Untari, 2025)",Observasi sekunder,Ukuran basis digital,Survei sampel (8.700 responden); batas metode APJII; dikutip via media
+I2,Penetrasi internet,Pengguna internet / populasi,%,2025,80.66,"APJII 2025 via detikInet (Haryanto, 2025)",Observasi sekunder,Jangkauan akses,"Populasi 284,4 juta menurut APJII; pertumbuhan pengguna hanya 1,16%"
+I3,Penetrasi internet Gen Z,Pengguna internet Gen Z / populasi Gen Z,%,2025,87.8,APJII 2025 via Bloomberg Technoz,Observasi sekunder,Kesiapan segmen muda,Batas usia generasi berbeda antar media
+I4,Penetrasi internet Milenial,Idem untuk Milenial,%,2025,89.12,APJII 2025 via Bloomberg Technoz,Observasi sekunder,Kesiapan segmen muda,Idem
+I5,Indeks literasi keuangan nasional,"Indeks SNLIK (pengetahuan, keterampilan, keyakinan, sikap, perilaku); metode Keberlanjutan",%,Survei 2025 (data awal 2025),66.46,OJK & BPS (2025),Observasi sekunder,Ukuran kapabilitas,"Metode Cakupan DNKI memberi angka berbeda (66,64); jangan dicampur"
+I6,Indeks inklusi keuangan nasional,Indeks SNLIK berbasis penggunaan produk; metode Keberlanjutan,%,Survei 2025,80.51,OJK & BPS (2025),Observasi sekunder,Ukuran akses/penggunaan,"Metode DNKI = 92,74; beda definisi"
+I7,Indeks literasi usia 18-25,"Idem, kelompok umur",%,Survei 2025,73.22,OJK & BPS (2025),Observasi sekunder,Segmentasi usia,Tidak memisahkan pelajar/pekerja
+I8,Indeks literasi usia 26-35,Idem,%,Survei 2025,74.04,OJK & BPS (2025),Observasi sekunder,Segmentasi usia,Idem
+I9,Indeks literasi kelompok pegawai/profesional,"Idem, kelompok pekerjaan",%,Survei 2025,85.8,OJK & BPS (2025),Observasi sekunder,Segmentasi pekerjaan,Kategori luas
+I10,Indeks literasi kelompok tidak/belum bekerja,Idem,%,Survei 2025,49.36,OJK & BPS (2025),Observasi sekunder / proksi mahasiswa,Segmentasi pekerjaan,Bukan khusus mahasiswa
+I11,Pengguna QRIS,Jumlah pengguna QRIS menurut BI (definisi sumber),juta orang,Akhir 2025,59.53,BI via GoodStats (2026),Observasi sekunder (proksi),Proksi konsumen pembayaran digital,Dikutip via agregator; definisi pengguna perlu dicek ke BI
+I12,Pertumbuhan volume transaksi QRIS,Volume transaksi QRIS tahunan (yoy),%,Triwulan IV 2025,139.99,BI via Bisnis.com (2026),Observasi sekunder,Momentum pembayaran digital,Berbeda antar rilis; periode berbeda tidak dibandingkan langsung

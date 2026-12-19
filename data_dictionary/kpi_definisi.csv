@@ -1,0 +1,14 @@
+Tahap funnel / kategori,KPI,Rumus,Pembilang,Penyebut,Satuan,Periode,Sumber data (rencana),Batas interpretasi,"Ambang pemicu (asumsi, belum diuji)"
+Awareness,Reach,Akun unik yang melihat konten,Akun unik terpapar,-,akun,mingguan,Platform media (owned/paid),Reach bukan awareness,-
+Interest,CTR,Klik / tayangan x 100%,Klik,Tayangan,%,mingguan,Platform iklan/konten,Klik bukan pembelian,CTR turun >30% dari baseline 4 minggu: periksa pesan
+Evaluation,Rasio kunjungan ke daftar,Pendaftaran / kunjungan halaman x 100%,Pendaftaran,Pengunjung unik halaman,%,mingguan,Analitik web,Pengunjung terdefinisi per sesi unik,Turun >30%: periksa halaman/harga
+Action,Aktivasi,Pengguna menyelesaikan onboarding / pendaftar x 100%,Pengguna selesai onboarding,Pendaftar,%,kohort bulanan,Analitik produk,Definisi 'selesai onboarding' harus tetap,<A05 dasar (45%): tinjau onboarding
+Retention,Retensi hari ke-30,Pengguna aktif hari 30 / pengguna kohort awal x 100%,Aktif di hari 30,Ukuran kohort,%,kohort bulanan,Analitik produk,Kohort dan periode harus dinyatakan,Turun di bawah skenario dasar: tinjau nilai modul
+Retention,Churn bulanan berbayar,Pelanggan berbayar berhenti dalam bulan / pelanggan berbayar awal bulan x 100%,Berhenti,Berbayar awal bulan,%,bulanan,Sistem langganan,Dihitung per kohort,> A08 dasar (6%): tinjau harga/nilai
+Revenue,Konversi aktif ke berbayar,Pelanggan berbayar baru / pengguna aktif dalam periode x 100%,Berbayar baru,Pengguna aktif periode,%,bulanan,Sistem langganan,Jangan campur dengan CTR,"< A07 rendah (1,5%): tahan akuisisi berbayar"
+Revenue,CLV,Kontribusi per pelanggan berbayar / churn berbayar,Rp kontribusi,Churn,Rp,triwulanan,Model Ekonomi,"Model sederhana, horizon tak terbatas",CLV/CAC < 1: hentikan akuisisi berbayar
+Operasi,Uptime,(menit total - menit gangguan) / menit total x 100%,Menit tersedia,Menit total,%,bulanan,Pemantauan sistem,Target konseptual; tidak ada janji,"< 99,5%: tinjau insiden (ambang asumsi)"
+Operasi,Waktu respons p95,Persentil ke-95 waktu respons halaman,-,-,detik,harian,Pemantauan sistem,Bukan rata-rata,> 2 detik: tinjau kapasitas (ambang asumsi)
+Operasi,Kegagalan pembayaran,Transaksi gagal / percobaan transaksi x 100%,Gagal,Percobaan,%,mingguan,Gateway,Pisahkan penyebab teknis vs saldo,> 5%: periksa gateway (ambang asumsi)
+Operasi,Beban dukungan,Tiket / agen / hari kerja,Tiket,Agen x hari kerja,tiket/agen/hari,mingguan,Helpdesk,Tiket ganda perlu dibersihkan,> 25: tambah agen atau otomasi
+Operasi,Utilisasi sesi puncak,Sesi konkuren puncak / kapasitas desain x 100%,Sesi puncak,Kapasitas desain,%,harian,Pemantauan sistem,Kapasitas desain belum diuji,> 70%: aktifkan pembatasan beban
